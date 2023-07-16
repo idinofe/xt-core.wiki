@@ -100,3 +100,6 @@ vite
 ```
 
 请注意，Vite 的 `package.json` 的 `exports` 字段是一个实验性的特性，目前仍在开发中，具体的用法和配置可能会有所变化。你可以在 Vite 的官方文档中了解更多关于 `package.json` 的 `exports` 字段的信息：[Vite - package.json exports](https://cn.vitejs.dev/guide/dep-pre-bundling.html#package-json-exports)
+
+https://cn.vitejs.dev/config/shared-options.html#resolve-conditions
+https://nodejs.org/api/packages.html#packages_conditional_exports
