@@ -104,6 +104,8 @@ vite
 https://cn.vitejs.dev/config/shared-options.html#resolve-conditions
 https://nodejs.org/api/packages.html#packages_conditional_exports
 
+Node.js 的 package.json 的 exports 说明-https://nodejs.org/api/packages.html#package-entry-points
+
 vue2项目如何处理polyfill-https://cli.vuejs.org/zh/guide/browser-compatibility.html#polyfill
 
 vite项目如何处理polyfill-https://github.com/vitejs/vite/tree/main/packages/plugin-legacy#polyfills
