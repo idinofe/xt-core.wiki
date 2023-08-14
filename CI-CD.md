@@ -11,6 +11,7 @@ npm ERR! command sh -c husky install npm ERR! sh: 1: husky: not found
 
 参考：https://github.com/typicode/husky/issues/914
 
+
 改为
 
 ```bash
